@@ -15,6 +15,7 @@
   <name xml:lang="ca-valencia">QMLKonsole</name>
   <name xml:lang="cs">QMLKonsole</name>
   <name xml:lang="de">QMLKonsole</name>
+  <name xml:lang="el">QMLKonsole</name>
   <name xml:lang="en-GB">QMLKonsole</name>
   <name xml:lang="eo">QMLKonsole</name>
   <name xml:lang="es">QMLKonsole</name>
@@ -59,6 +60,7 @@
   <summary xml:lang="ca-valencia">Aplicació de terminal mòbil</summary>
   <summary xml:lang="cs">Mobilní terminálová aplikace</summary>
   <summary xml:lang="de">Mobile Terminal-Anwendung</summary>
+  <summary xml:lang="el">Εφαρμογή τερματικού για κινητές συσκευές</summary>
   <summary xml:lang="en-GB">Mobile terminal application</summary>
   <summary xml:lang="eo">Poŝtelefona terminal-aplikaĵo</summary>
   <summary xml:lang="es">Aplicación de terminal móvil</summary>
@@ -110,6 +112,7 @@
     <p xml:lang="ca-valencia">Aplicació de terminal que oferix botons de teclat addicionals, el qual és útil en els dispositius tàctils.</p>
     <p xml:lang="cs">Terminálová aplikace nabízející další klávesové zkratky, které se hodí na dotykových zařízeních.</p>
     <p xml:lang="de">Terminal-Anwendung mit zusätzlichen Tasten-Knöpfen für Touch-Geräte.</p>
+    <p xml:lang="el">Εφαρμογή τερματικού με πρόσθετα πλήκτρα που διευκολύνουν τη χρήση σε συσκευές με οθόνη αφής.</p>
     <p xml:lang="en-GB">Terminal application offering additional keyboard buttons useful on touch devices.</p>
     <p xml:lang="eo">Terminala aplikaĵo ofertanta kromajn klavarbutonojn utilajn sur tuŝaj aparatoj.</p>
     <p xml:lang="es">Aplicación de terminal que ofrece botones de teclado adicionales para dispositivos táctiles.</p>
@@ -158,6 +161,7 @@
       <caption xml:lang="ca-valencia">QMLKonsole</caption>
       <caption xml:lang="cs">QMLKonsole</caption>
       <caption xml:lang="de">QMLKonsole</caption>
+      <caption xml:lang="el">QMLKonsole</caption>
       <caption xml:lang="en-GB">QMLKonsole</caption>
       <caption xml:lang="eo">QMLKonsole</caption>
       <caption xml:lang="es">QMLKonsole</caption>
@@ -206,6 +210,7 @@
       <caption xml:lang="ca-valencia">Configuració</caption>
       <caption xml:lang="cs">Nastavení</caption>
       <caption xml:lang="de">Einstellungen</caption>
+      <caption xml:lang="el">Ρυθμίσεις</caption>
       <caption xml:lang="en-GB">Settings</caption>
       <caption xml:lang="eo">Agordoj</caption>
       <caption xml:lang="es">Preferencias</caption>
@@ -308,6 +313,7 @@
           <li xml:lang="ca">Corregeix els botons de barra d'eines de barra i titlla que no funcionen</li>
           <li xml:lang="ca-valencia">Corregix els botons de barra d'eines de barra i titlla que no funcionen</li>
           <li xml:lang="cs">Oprava nefunkčních tlačítek na liště a na panelu nástrojů</li>
+          <li xml:lang="el">Διορθώθηκε η λειτουργία των κουμπιών της κατακόρυφης γραμμής και της περισπωμένης στη γραμμή εργαλείων</li>
           <li xml:lang="es">Se han corregido la barra y los botones de la barra de herramientas de tilde que no funcionaban.</li>
           <li xml:lang="eu">Tresna-barrako barra eta tilde botoiak ez ibiltzearen arazoa konpondu da</li>
           <li xml:lang="fi">Korjattu |- ja ~-työkalurivipainikkeiden toimimattomuus</li>
@@ -342,6 +348,7 @@
           <li xml:lang="ca-valencia">Millores generals en la interfície d'usuari</li>
           <li xml:lang="cs">Obecná vylepšení uživatelského rozhraní</li>
           <li xml:lang="de">Generelle Verbesserungen der Benutzeroberfläche</li>
+          <li xml:lang="el">Γενικές βελτιώσεις στο περιβάλλον χρήστη</li>
           <li xml:lang="es">Mejoras generales de la interfaz de usuario.</li>
           <li xml:lang="eu">Erabiltzaile-interfazearen hobekuntza orokorrak</li>
           <li xml:lang="fi">Yleisiä käyttöliittymäparannuksia</li>
@@ -385,6 +392,7 @@
           <li xml:lang="ca">Corregeix la implementació de les tecles modificadores com Alt i Ctrl</li>
           <li xml:lang="ca-valencia">Corregix la implementació de les tecles modificadores com «Alt» i «Ctrl»</li>
           <li xml:lang="cs">Opravena podpora modifikačních kláves, jako jsou Alt a Ctrl</li>
+          <li xml:lang="el">Διορθώθηκε η υποστήριξη πλήκτρων τροποποίησης όπως τα Alt και Ctrl</li>
           <li xml:lang="es">Se ha corregido la compatibilidad con teclas modificadoras, como Alt y Ctrl</li>
           <li xml:lang="eu">Alt eta Ktrl gisako tekla aldatzaileetarako euskarria hobetu da</li>
           <li xml:lang="fi">Korjattu Alt- ja Ctrl-tyyppisten muunnosnäppäinten tuki</li>
@@ -419,6 +427,7 @@
           <li xml:lang="ca-valencia">Reestructuració de codi i millores generals en la interfície d'usuari</li>
           <li xml:lang="cs">Přepis kódu a obecná vylepšení uživatelského rozhraní</li>
           <li xml:lang="de">Programmcode-Umstrukturierung und generelle Verbesserungen der Benutzeroberfläche</li>
+          <li xml:lang="el">Αναδιάρθρωση του κώδικα και γενικές βελτιώσεις στο περιβάλλον χρήστη</li>
           <li xml:lang="es">Refactorización del código y mejoras generales de la interfaz de usuario.</li>
           <li xml:lang="eu">Kodearen berrantolaketa eta erabiltzaile-interfazearen hobekuntza orokorrak</li>
           <li xml:lang="fi">Koodiuudistuksia ja yleisiä käyttöliittymäparannuksia</li>
@@ -459,6 +468,7 @@
           <li xml:lang="ca">Encabeix més botons d'acció a la barra d'eines</li>
           <li xml:lang="ca-valencia">Encabix més botons d'acció a la barra d'eines</li>
           <li xml:lang="cs">Umístěno více akčních tlačítek na panel nástrojů</li>
+          <li xml:lang="el">Η γραμμή εργαλείων χωράει περισσότερα κουμπιά ενεργειών</li>
           <li xml:lang="es">Permitir más botones de acción en la barra de herramientas.</li>
           <li xml:lang="eu">Tresna-barran ekintza-botoi gehiago sartzen dira</li>
           <li xml:lang="fi">Sovitettu työkaluriville lisää toimintopainikkeita</li>
@@ -492,6 +502,7 @@
           <li xml:lang="ca">Refà les disposicions de la barra d'eines i afegeix la implementació de pestanyes</li>
           <li xml:lang="ca-valencia">Refà les disposicions de la barra d'eines i afig la implementació de pestanyes</li>
           <li xml:lang="cs">Přepracované rozložení panelů nástrojů a přidání podpory záložek</li>
+          <li xml:lang="el">Επανασχεδιάστηκαν οι διατάξεις της γραμμής εργαλείων και προστέθηκε υποστήριξη για καρτέλες</li>
           <li xml:lang="es">Reajuste de los diseños de las barras de herramientas y compatibilidad con pestañas.</li>
           <li xml:lang="eu">Tresna-barren antolaerak berrantolatu dira eta fitxen euskarria gehitu da</li>
           <li xml:lang="fi">Työstetty työkalurivien asettelu uudelleen ja lisätty välilehtituki</li>
@@ -526,6 +537,7 @@
           <li xml:lang="ca-valencia">Afig un diàleg de confirmació per a tancar la pestanya</li>
           <li xml:lang="cs">Přidáno potvrzovací dialogové okno pro zavření karty</li>
           <li xml:lang="de">Bestätigungsdialog beim Schließen von Unterfenstern hinzugefügt</li>
+          <li xml:lang="el">Προστέθηκε διάλογος επιβεβαίωσης για το κλείσιμο καρτέλας</li>
           <li xml:lang="es">Se ha añadido un diálogo de confirmación para cerrar pestañas.</li>
           <li xml:lang="eu">Fitxa ixteko berrespen elkarrizketa-koadroa gehitu da</li>
           <li xml:lang="fi">Lisätty vahvistusikkuna välilehden sulkemisesta</li>
@@ -571,6 +583,7 @@
         <p xml:lang="ca-valencia">Plasma Mobile Gear 21.06</p>
         <p xml:lang="cs">Plasma Mobile Gear 21.06</p>
         <p xml:lang="de">Plasma Mobile Gear 21.06</p>
+        <p xml:lang="el">Plasma Mobile Gear 21.06</p>
         <p xml:lang="es">Plasma Mobile Gear 21.06</p>
         <p xml:lang="eu">Plasma Mobile Gear 21.06</p>
         <p xml:lang="fi">Plasma Mobile Gear 21.06</p>
@@ -605,6 +618,7 @@
           <li xml:lang="ca">Buildsystem: cerca «qmltermwidget»</li>
           <li xml:lang="ca-valencia">Buildsystem: busca «qmltermwidget»</li>
           <li xml:lang="cs">buildsystem: vyhledávání pro qmltermwidget</li>
+          <li xml:lang="el">Σύστημα κατασκευής: αναζήτηση του qmltermwidget</li>
           <li xml:lang="es">buildsystem: búsqueda de qmltermwidget.</li>
           <li xml:lang="eu">eraikitze-sistema: qmltermwidget bilatzen du</li>
           <li xml:lang="fi">koostamisjärjestelmä: etsitään qmltermwidgetiä</li>
