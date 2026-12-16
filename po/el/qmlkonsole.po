@@ -1,0 +1,337 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the qmlkonsole package.
+#
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: qmlkonsole\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-20 00:48+0000\n"
+"PO-Revision-Date: 2026-12-15 21:04+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Πέτρος Βιδάλης"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "pvidalis@gmail.com"
+
+#: commandline.cpp:11
+#, kde-format
+msgid "Execute the following command and arguments"
+msgstr "Εκτέλεση της ακόλουθης εντολής με τα ορίσματά της"
+
+#: commandline.cpp:12
+#, kde-format
+msgid "Command to execute, followed by its arguments"
+msgstr "Εντολή προς εκτέλεση ακολουθούμενη από τα ορίσματά της"
+
+#: commandline.cpp:13
+#, kde-format
+msgid "Set the initial working directory to 'dir'"
+msgstr "Ορισμός του «dir» ως αρχικού καταλόγου εργασίας"
+
+#: contents/ui/main.qml:15
+#, kde-format
+msgid "Terminal"
+msgstr "Τερματικό"
+
+#: contents/ui/SavedCommandsDialog.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "Saved Commands"
+msgstr "Αποθηκευμένες εντολές"
+
+#: contents/ui/SavedCommandsDialog.qml:25
+#, kde-format
+msgid "Configure"
+msgstr "Διαμόρφωση"
+
+#: contents/ui/SavedCommandsDialog.qml:50
+#: contents/ui/SavedCommandsSettings.qml:51
+#, kde-format
+msgid "No saved commands"
+msgstr "Δεν υπάρχουν αποθηκευμένες εντολές"
+
+#: contents/ui/SavedCommandsDialog.qml:51
+#: contents/ui/SavedCommandsSettings.qml:52
+#, kde-format
+msgid "Save commands to quickly run them without typing them out."
+msgstr ""
+"Αποθηκεύστε εντολές για να τις εκτελείτε γρήγορα χωρίς να τις πληκτρολογείτε."
+
+#: contents/ui/SavedCommandsSettings.qml:18
+#, kde-format
+msgid "Saved Commands"
+msgstr "Αποθηκευμένες εντολές"
+
+#: contents/ui/SavedCommandsSettings.qml:25
+#: contents/ui/SavedCommandsSettings.qml:96
+#, kde-format
+msgid "Add Command"
+msgstr "Προσθήκη εντολής"
+
+#: contents/ui/SavedCommandsSettings.qml:30
+#, kde-format
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+#: contents/ui/SavedCommandsSettings.qml:56
+#, kde-format
+msgid "Add command"
+msgstr "Προσθήκη εντολής"
+
+#: contents/ui/SavedCommandsSettings.qml:87
+#, kde-format
+msgid "Command %1 removed"
+msgstr "Η εντολή %1 αφαιρέθηκε"
+
+#: contents/ui/SettingsComponent.qml:24
+#, kde-format
+msgid "General"
+msgstr "Γενικά"
+
+#: contents/ui/SettingsComponent.qml:33
+#, kde-format
+msgid "About"
+msgstr "Σχετικά"
+
+#: contents/ui/SettingsComponent.qml:44
+#, kde-format
+msgid "Appearance"
+msgstr "Εμφάνιση"
+
+#: contents/ui/SettingsComponent.qml:53
+#, kde-format
+msgid "Color scheme"
+msgstr "Χρωματικός συνδυασμός"
+
+#: contents/ui/SettingsComponent.qml:69 contents/ui/SettingsComponent.qml:83
+#, kde-format
+msgid "Font Family"
+msgstr "Οικογένεια γραμματοσειράς"
+
+#: contents/ui/SettingsComponent.qml:116
+#, kde-format
+msgctxt "@title:window"
+msgid "Pick font"
+msgstr "Επιλογή γραμματοσειράς"
+
+#: contents/ui/SettingsComponent.qml:180
+#, kde-format
+msgid "Font Size"
+msgstr "Μέγεθος γραμματοσειράς"
+
+#: contents/ui/SettingsComponent.qml:205
+#, kde-format
+msgid "Window Transparency"
+msgstr "Διαφάνεια παραθύρου"
+
+#: contents/ui/SettingsComponent.qml:243
+#, kde-format
+msgid "Blur Background"
+msgstr "Θόλωση φόντου"
+
+#: contents/ui/SettingsComponent.qml:257
+#, kde-format
+msgid "Always Show Keyboard Modifier Buttons"
+msgstr "Πάντα εμφάνιση των κουμπιών για τα πλήκτρα τροποποίησης"
+
+#: contents/ui/SettingsComponent.qml:268
+#, kde-format
+msgctxt "@title:group"
+msgid "Scrollback"
+msgstr "Ιστορικό κύλισης"
+
+#: contents/ui/SettingsComponent.qml:277
+#, kde-format
+msgctxt "@option:check"
+msgid "Unlimited scrollback"
+msgstr "Απεριόριστο ιστορικό κύλισης"
+
+#: contents/ui/SettingsComponent.qml:298
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Scrollback lines"
+msgstr "Γραμμές ιστορικού κύλισης"
+
+#: contents/ui/SettingsDialog.qml:17 contents/ui/SettingsPage.qml:16
+#: contents/ui/TerminalPage.qml:283
+#, kde-format
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: contents/ui/TerminalKeyToolBar.qml:72
+#, kde-format
+msgctxt "Control Key (should match the key on the keyboard of the locale)"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: contents/ui/TerminalKeyToolBar.qml:90
+#, kde-format
+msgctxt "Alt Key (should match the key on the keyboard of the locale)"
+msgid "Alt"
+msgstr "Alt"
+
+#: contents/ui/TerminalKeyToolBar.qml:106
+#, kde-format
+msgctxt "Escape key (should match the key on the keyboard of the locale)"
+msgid "Esc"
+msgstr "Esc"
+
+#: contents/ui/TerminalKeyToolBar.qml:113
+#, kde-format
+msgctxt ""
+"Tab character key (should match the key on the keyboard of the locale)"
+msgid "Tab"
+msgstr "Tab"
+
+#: contents/ui/TerminalKeyToolBar.qml:163
+#, kde-format
+msgid "Toggle Virtual Keyboard"
+msgstr "Εμφάνιση ή απόκρυψη εικονικού πληκτρολογίου"
+
+#: contents/ui/TerminalPage.qml:182
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "New Tab"
+msgstr "Νέα καρτέλα"
+
+#: contents/ui/TerminalPage.qml:193
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Saved Commands"
+msgstr "Αποθηκευμένες εντολές"
+
+#: contents/ui/TerminalPage.qml:200
+#, kde-format
+msgid "reverse-i-search"
+msgstr "Αντίστροφη διαδραστική αναζήτηση"
+
+#: contents/ui/TerminalPage.qml:209
+#, kde-format
+msgid "Cancel current command"
+msgstr "Ακύρωση τρέχουσας εντολής"
+
+#: contents/ui/TerminalPage.qml:218
+#, kde-format
+msgid "Send EOF"
+msgstr "Αποστολή EOF"
+
+#: contents/ui/TerminalPage.qml:227
+#, kde-format
+msgid "Cursor to line start"
+msgstr "Δρομέας στην αρχή της γραμμής"
+
+#: contents/ui/TerminalPage.qml:236
+#, kde-format
+msgid "Cursor to line end"
+msgstr "Δρομέας στο τέλος της γραμμής"
+
+#: contents/ui/TerminalPage.qml:245
+#, kde-format
+msgid "Kill to line end"
+msgstr "Αποκοπή μέχρι το τέλος της γραμμής"
+
+#: contents/ui/TerminalPage.qml:254
+#, kde-format
+msgid "Paste from kill buffer"
+msgstr "Επικόλληση από την προσωρινή μνήμη αποκοπής"
+
+#: contents/ui/TerminalPage.qml:263
+#, kde-format
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+#: contents/ui/TerminalPage.qml:274
+#, kde-format
+msgid "Paste"
+msgstr "Επικόλληση"
+
+#: contents/ui/TerminalPage.qml:347
+#, kde-format
+msgctxt "@title:window"
+msgid "Confirm closing %1"
+msgstr "Επιβεβαίωση κλεισίματος της καρτέλας %1"
+
+#: contents/ui/TerminalPage.qml:363
+#, kde-format
+msgid ""
+"A process is currently running in this tab. Are you sure you want to close "
+"it?"
+msgstr ""
+"Εκτελείται μια διεργασία σε αυτή την καρτέλα. Θέλετε σίγουρα να την κλείσετε;"
+
+#: contents/ui/TerminalPage.qml:373
+#, kde-format
+msgctxt "@title:window"
+msgid "Confirm closing window"
+msgstr "Επιβεβαίωση κλεισίματος του παραθύρου"
+
+#: contents/ui/TerminalPage.qml:386
+#, kde-format
+msgid ""
+"There are processes currently running in this window. Are you sure you want "
+"to close it?"
+msgstr ""
+"Εκτελούνται διεργασίες σε αυτό το παράθυρο. Θέλετε σίγουρα να το κλείσετε;"
+
+#: contents/ui/TerminalPage.qml:387
+#, kde-format
+msgid ""
+"A process is currently running in this window. Are you sure you want to "
+"close it?"
+msgstr ""
+"Εκτελείται μια διεργασία σε αυτό το παράθυρο. Θέλετε σίγουρα να το κλείσετε;"
+
+#: contents/ui/TerminalPage.qml:394
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Tab"
+msgstr "Επιλογή καρτέλας"
+
+#: contents/ui/TerminalPage.qml:440
+#, kde-format
+msgid "Close"
+msgstr "Κλείσιμο"
+
+#: contents/ui/TerminalPage.qml:453
+#, kde-format
+msgid "selection mode"
+msgstr "Λειτουργία επιλογής"
+
+#: contents/ui/TerminalPage.qml:461
+#, kde-format
+msgid "Disable"
+msgstr "Απενεργοποίηση"
+
+#: main.cpp:39
+#, kde-format
+msgid "© 2020-2022 KDE Community"
+msgstr "© 2020-2022 Κοινότητα KDE"
+
+#: main.cpp:41
+#, kde-format
+msgid "Jonah Brüchert"
+msgstr "Jonah Brüchert"
+
+#: main.cpp:42
+#, kde-format
+msgid "Devin Lin"
+msgstr "Devin Lin"
+
+#: terminaltabmodel.cpp:68
+#, kde-format
+msgid "Tab %1"
+msgstr "Καρτέλα %1"
