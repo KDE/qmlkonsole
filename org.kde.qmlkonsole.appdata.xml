@@ -52,6 +52,7 @@
   <name xml:lang="tr">QMLKonsole</name>
   <name xml:lang="ug">QMLKonsole</name>
   <name xml:lang="uk">QMLKonsole</name>
+  <name xml:lang="uz">QMLKonsole</name>
   <name xml:lang="zh-CN">QMLKonsole</name>
   <name xml:lang="zh-TW">QMLKonsole</name>
   <summary>Mobile terminal application</summary>
@@ -97,6 +98,7 @@
   <summary xml:lang="tr">Taşınabilir uçbirim uygulaması</summary>
   <summary xml:lang="ug">كۆچمە تېرمىنال پىروگراممىسى</summary>
   <summary xml:lang="uk">Програма-термінал для мобільних пристроїв</summary>
+  <summary xml:lang="uz">Mobil terminal ilovasi</summary>
   <summary xml:lang="zh-CN">移动终端程序</summary>
   <summary xml:lang="zh-TW">行動端終端機應用程式</summary>
   <url type="homepage">https://apps.kde.org/qmlkonsole</url>
@@ -149,6 +151,7 @@
     <p xml:lang="tr">Dokunmatik aygıtlarda kullanışlı ek klavye düğmeleri sunan uçbirim uygulaması.</p>
     <p xml:lang="ug">سېزىمچان ئۈسكۈنىلەر ئۈچۈن قولايلىق قوشۇمچە ھەرپتاختا توپچىسى تەمىنلەنگەن تېرمىنال پىروگراممىسى.</p>
     <p xml:lang="uk">Програма-термінал, у якій передбачено додаткові клавіші, які є зручними на сенсорних пристроях.</p>
+    <p xml:lang="uz">Sensorli qurilmalarda qulay bölgan qöşimça klaviatura tugmalarini taklif etuvçi terminal ilovasi.</p>
     <p xml:lang="zh-CN">针对触屏设备提供额外键盘按钮的移动端终端应用程序。</p>
     <p xml:lang="zh-TW">一個終端機應用程式，提供觸控裝置實用的額外鍵盤按鍵。</p>
   </description>
@@ -198,6 +201,7 @@
       <caption xml:lang="tr">QMLKonsole</caption>
       <caption xml:lang="ug">QMLKonsole</caption>
       <caption xml:lang="uk">QMLKonsole</caption>
+      <caption xml:lang="uz">QMLKonsole</caption>
       <caption xml:lang="zh-CN">QMLKonsole</caption>
       <caption xml:lang="zh-TW">QMLKonsole</caption>
       <image>https://cdn.kde.org/screenshots/qmlkonsole/main.png</image>
@@ -243,6 +247,7 @@
       <caption xml:lang="tr">Ayarlar</caption>
       <caption xml:lang="ug">تەڭشەك</caption>
       <caption xml:lang="uk">Параметри</caption>
+      <caption xml:lang="uz">Sozlamalar</caption>
       <caption xml:lang="zh-CN">设置</caption>
       <caption xml:lang="zh-TW">設定</caption>
       <image>https://cdn.kde.org/screenshots/qmlkonsole/settings.png</image>
@@ -340,6 +345,7 @@
           <li xml:lang="tr">Çubuk ve yaklaşık işareti (tilde) araç çubuğu düğmelerinin çalışmaması düzeltildi.</li>
           <li xml:lang="ug">«|» ۋە «~» قورال بالداق توپچە ئىشلىمەسلىكنى ئوڭشايدۇ</li>
           <li xml:lang="uk">Виправлено працездатність кнопок з рискою та тильдою на панелі інструментів</li>
+          <li xml:lang="uz">Asboblar panelidagi tayoqça va tilda tugmalari işlamasligi tuzatildi</li>
           <li xml:lang="zh-CN">修复工具栏和工具栏按钮不工作</li>
           <li xml:lang="zh-TW">修正 "|" 和 "~" 工作列按鈕無法正常運作的問題</li>
           <li>General user interface improvements</li>
@@ -375,6 +381,7 @@
           <li xml:lang="tr">Genel kullanıcı arayüzü iyileştirmeleri</li>
           <li xml:lang="ug">ئادەتتىكى ئىشلەتكۈچى ئارايۈزىنى ياخشىلايدۇ</li>
           <li xml:lang="uk">Загальні удосконалення інтерфейсу користувача</li>
+          <li xml:lang="uz">Foydalanuvçi interfeysining umumiy yaxşilanişlari</li>
           <li xml:lang="zh-CN">常规用户界面改进</li>
           <li xml:lang="zh-TW">一些使用者介面改善</li>
         </ul>
@@ -419,6 +426,7 @@
           <li xml:lang="tr">Seçenek ve Kontrol gibi niteleyici düğmeler desteği düzeltildi.</li>
           <li xml:lang="ug">«Alt» ۋە «Ctrl» غا ئوخشاش بىرىكمە كۇنۇپكىنى قوللاشنى ئوڭشايدۇ</li>
           <li xml:lang="uk">Виправлено підтримку клавіш-модифікаторів, зокрема Alt і Ctrl</li>
+          <li xml:lang="uz">Alt va Ctrl kabi modifikator tugmalarini qöllab-quvvatlaş tuzatildi</li>
           <li xml:lang="zh-CN">修复对 Alt 和 Ctrl 等修饰键的支持</li>
           <li xml:lang="zh-TW">修正對 Alt 或 Ctrl 等修飾鍵的支援</li>
           <li>Code refactoring and general user interface improvements</li>
@@ -454,6 +462,7 @@
           <li xml:lang="tr">Kod iyileştirmesi ve genel kullanıcı arayüzü iyileştirmeleri</li>
           <li xml:lang="ug">كود قۇرۇلمىسىنى قايتا ئۆزگەرتىپ ۋە ئادەتتىكى ئىشلەتكۈچى ئارايۈزىنى ياخشىلايدۇ</li>
           <li xml:lang="uk">Переформатування програмного коду та загальні удосконалення інтерфейсу користувача</li>
+          <li xml:lang="uz">Kodni refaktoring qiliş va foydalanuvçi interfeysining umumiy yaxşilanişlari</li>
           <li xml:lang="zh-CN">代码重构和常规用户界面改进</li>
           <li xml:lang="zh-TW">程式碼重構與一些使用者介面改善</li>
         </ul>
@@ -495,6 +504,7 @@
           <li xml:lang="tr">Araç çubuğuna daha fazla eylem düğmesi sığdırıldı.</li>
           <li xml:lang="ug">قورال بالداقتا تېخىمۇ كۆپ مەشغۇلات توپچىسىنى سىغدۇرىدۇ</li>
           <li xml:lang="uk">Реалізовано збільшення кількості кнопок дій на панелі інструментів</li>
+          <li xml:lang="uz">Asboblar paneliga köproq amal tugmalari siğdirildi</li>
           <li xml:lang="zh-CN">在工具栏中显示更多操作按钮</li>
           <li xml:lang="zh-TW">讓工具列包含更多動作按鈕</li>
           <li>Rework toolbar layouts and add tab support</li>
@@ -529,6 +539,7 @@
           <li xml:lang="tr">Araç çubuğu yerleşimleri yeniden çalışıldı ve sekme desteği eklendi.</li>
           <li xml:lang="ug">قورال بالداق جايلاشتۇرۇلۇشىنى ئۆزگەرتىپ، بەتكۈچ قوللاشنى قوشىدۇ</li>
           <li xml:lang="uk">Перероблено компонування панелей інструментів та додано підтримку вкладок</li>
+          <li xml:lang="uz">Asboblar paneli joylaşuvi qayta işlandi va varaqlar qöllab-quvvatlaşi qöşildi</li>
           <li xml:lang="zh-CN">重构工具栏布局并添加标签页支持</li>
           <li xml:lang="zh-TW">修改工具列佈局，新增分頁支援</li>
           <li>Add confirmation dialog for closing tab</li>
@@ -564,6 +575,7 @@
           <li xml:lang="tr">Sekme kapatma için onay iletişim kutusu eklendi.</li>
           <li xml:lang="ug">بەتكۈچنى يېپىشتىن ئىلگىرى جەزملەش سۆزلەشكۈسىنى قوشىدۇ</li>
           <li xml:lang="uk">Додано вікно підтвердження для закриття вкладки</li>
+          <li xml:lang="uz">Varaqni yopiş uçun tasdiqlaş oynasi qöşildi</li>
           <li xml:lang="zh-CN">关闭标签页前显示确认对话框</li>
           <li xml:lang="zh-TW">關閉分頁時顯示確認對話框</li>
         </ul>
@@ -610,6 +622,7 @@
         <p xml:lang="tr">Plasma Mobile Gear 21.06</p>
         <p xml:lang="ug">Plasma Mobile Gear 21.06</p>
         <p xml:lang="uk">Plasma Mobile Gear 21.06</p>
+        <p xml:lang="uz">Plasma Mobile Gear 21.06</p>
         <p xml:lang="zh-CN">Plasma Mobile Gear 21.06</p>
         <p xml:lang="zh-TW">Plasma 行動 Gear 21.06</p>
         <ul>
@@ -645,6 +658,7 @@
           <li xml:lang="tr">buildsystem: qmltermwidget için arama yap</li>
           <li xml:lang="ug">سىستېما ھاسىللاش:qmltermwidget ئىزدە</li>
           <li xml:lang="uk">Система збирання: реалізовано пошук qmltermwidget</li>
+          <li xml:lang="uz">yiğiş tizimi: qmltermwidget ni qidiriş</li>
           <li xml:lang="zh-CN">构建系统：搜索 qmltermwidget</li>
           <li xml:lang="zh-TW">編譯系統：尋找 qmltermwidget</li>
         </ul>
