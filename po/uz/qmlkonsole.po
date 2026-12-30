@@ -68,7 +68,7 @@ msgstr "Saqlangan buyruqlar yöq"
 #, kde-format
 msgid "Save commands to quickly run them without typing them out."
 msgstr ""
-"Buyruqlarni qaytadan terib ötirimasdan tez işga tüşiriş uçun saqlab qöying."
+"Buyruqlarni qaytadan terib ötirmasdan tez işga tuşiriş uçun saqlab qöying."
 
 #: contents/ui/SavedCommandsSettings.qml:18
 #, kde-format
